@@ -1,3 +1,4 @@
+import Cart from "./useReduser";
 import UserProfileCard from "./UserProfileCard";
 
 const user = {
@@ -12,6 +13,7 @@ export default function Home() {
     <main className="flex min-h-screen flex-col items-center bg-gray-100 p-8">
       <h1 className="mb-6 text-3xl font-bold">Профиль пользователя</h1>
       <UserProfileCard {...user} />
+      <Cart />
     </main>
   );
 }
